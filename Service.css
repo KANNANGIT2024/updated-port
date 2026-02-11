@@ -1,0 +1,179 @@
+/* .offer {
+  text-align: center;
+  padding-top: 200px;
+  line-height: 1.8;
+}
+.offer h1 {
+  font-size: 40px;
+  padding-top: 5px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.USA {
+  padding-top: 10px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.design {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  padding: 40px;
+}
+
+.web h2 {
+  font-size: 20px;
+  padding: 15px;
+}
+.web p {
+  line-height: 1.8;
+  padding: 15px;
+}
+
+.web h6 {
+  line-height: 1.8;
+  padding: 15px;
+}
+.web {
+  border: 4px solid transparent; 
+  border-radius: 10px;
+  background-color: white;
+  padding: 35px 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.web:hover {
+  transform: translateY(-2px) translateX(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background-color: #fbf4fe;
+  border-right: 4px solid black;
+  border-bottom: 4px solid #000000;
+  transition: all 0.3s ease;
+} */
+
+
+/* Offer Header */
+.offer {
+  text-align: center;
+  padding-top: 200px;
+  line-height: 1.8;
+}
+
+.offer h1 {
+  font-size: 40px;
+  padding-top: 5px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.USA {
+  padding-top: 10px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+/* Grid Layout */
+.design {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+}
+
+/* Card */
+.web {
+  /* border: 4px solid transparent; */
+  border-radius: 10px;
+  background-color: white;
+  padding: 35px 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+     cursor: pointer;
+}
+
+.web h2 {
+ 
+  padding: 15px;
+   font-size: 18px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.web p {
+  line-height: 1.8;
+  padding: 15px;
+  font-weight: lighter;
+}
+
+.web h6{
+   line-height: 1.8;
+  padding: 15px;
+}
+/* Hover Effect */
+.web:hover {
+  transform: translateY(-2px) translateX(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  /* background-color: #fbf4fe; */
+  border-right: 2px solid black;
+  border-bottom: 2px solid #000000;
+}
+
+.web svg {
+    width: 15px;
+    height: 15px;
+    padding: 15px;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #a020f0, #ff8c00);
+    color: white;
+     margin-left: 10px;
+}
+
+@media (max-width: 992px) {
+
+  .offer {
+    padding-top: 120px;
+  }
+
+  .offer h1 {
+    font-size: 32px;
+  }
+
+  .design {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 30px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .offer {
+    padding-top: 80px;
+  }
+
+  .offer h1 {
+    font-size: 24px;
+  }
+
+  .USA {
+    font-size: 14px;
+  }
+
+  .design {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .web {
+    padding: 25px 20px;
+  }
+
+  .web h2 {
+    font-size: 18px;
+  }
+
+  .web p,
+  .web h6 {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

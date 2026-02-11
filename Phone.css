@@ -1,0 +1,59 @@
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on desktop */
+    gap: 30px;
+    padding: 40px;
+      background: linear-gradient(to bottom right, #ffffff, #f0f7ff);
+}
+
+.contact-item {
+    border: 2px solid transparent;
+    border-radius: 10px;
+      background: white;
+   padding: 30px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      cursor: pointer;
+}
+
+.contact-item:hover {
+    transform: translateY(-2px) translateX(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-right: 2px solid black;
+    border-bottom: 2px solid #000000;
+}
+
+.contact-item svg {
+    width: 20px;
+    height: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #a020f0, #ff8c00);
+    color: white;
+}
+
+.contact-item h3 {
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.contact-item h2 {
+      line-height: 1.8;
+  padding: 15px;
+  font-weight: lighter;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr; /* single column on mobile */
+        padding: 20px;
+    }
+
+    .contact-item {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 20px auto;
+    }
+}

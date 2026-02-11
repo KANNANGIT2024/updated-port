@@ -1,0 +1,147 @@
+
+.portfolio-header {
+  text-align: center;
+  padding-top: 200px;
+  line-height: 1.8;
+}
+
+.portfolio-header h1 {
+  font-size: 40px;
+  padding-top: 5px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.portfolio-header h4 {
+  font-size: 20px;
+  color: #777;
+  letter-spacing: 1px;
+}
+
+.portfolio-text {
+  padding-top: 10px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: #444;
+}
+
+/* Portfolio Images Container */
+.img-port {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top: 40px;
+}
+
+/* Individual Portfolio Item */
+.portfolio-item {
+  position: relative;
+  max-width: 350px;
+}
+
+.portfolio-item img {
+  width: 100%;
+  border-radius: 20px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Portfolio Image Captions Box */
+.img-caption {
+  text-align: center;
+  margin-top: 10px;
+  display: block;           /* box effect */
+  background-color: white;   
+  padding: 10px 15px;             
+  border-radius: 20px;           
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1); 
+}
+
+.img-caption h2 {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.img-caption p {
+  font-size: 14px;
+  color: #555;
+  margin: 2px 0;
+}
+
+
+/* Image Captions */
+.img-caption {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.img-caption h2 {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.img-caption p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Responsive for Tablet */
+@media (max-width: 992px) {
+  .portfolio-header {
+    padding-top: 120px;
+  }
+
+  .portfolio-header h1 {
+    font-size: 32px;
+  }
+
+  .img-port {
+    gap: 15px;
+  }
+
+  .portfolio-item {
+    max-width: 45%; /* two images per row */
+    margin-bottom: 20px;
+  }
+}
+
+/* Responsive for Mobile */
+@media (max-width: 600px) {
+  .portfolio-header {
+    padding-top: 80px;
+  }
+
+  .portfolio-header h1 {
+    font-size: 24px;
+  }
+
+  .portfolio-header h4 {
+    font-size: 16px;
+  }
+
+  .portfolio-text {
+    font-size: 14px;
+  }
+
+  .img-port {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portfolio-item {
+    max-width: 100%;
+  }
+
+  .img-caption h2 {
+    font-size: 16px;
+  }
+
+  .img-caption p {
+    font-size: 12px;
+  }
+}
+
+

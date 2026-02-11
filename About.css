@@ -1,0 +1,328 @@
+/* ========================= */
+/* ABOUT SECTION */
+/* ========================= */
+
+.about-section {
+  width: 85%;
+  margin: auto;
+  padding-top: 160px;
+}
+
+/* Title */
+.about-me h5 {
+  color: #777;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.about-me h3 {
+  font-family: 'Times New Roman', serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* ========================= */
+/* MAIN GRID */
+/* ========================= */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+/* ========================= */
+/* IMAGE */
+/* ========================= */
+
+.profile-img {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-img img {
+  width: 100%;
+  max-width: 480px;  
+  height: auto;       
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  object-fit: contain;
+}
+
+/* ========================= */
+/* TEXT */
+/* ========================= */
+
+.about-text {
+  align-self: flex-start;
+}
+
+.about-text p {
+  line-height: 1.8;
+  font-size: 18px;
+  color: #444;
+}
+
+/* ========================= */
+/* SUB GRID (CARDS) */
+/* ========================= */
+
+.sub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card {
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background-color: white;
+  padding: 35px 25px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-right: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+
+.card p {
+  font-size: 16px;
+  color: #555;
+  margin: 5px 0;
+}
+
+/* ========================= */
+/* TOOLS */
+/* ========================= */
+
+.tool {
+  display: flex;
+  gap: 30px;
+  padding-top: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.tool-box {
+  width: 80px;
+  height: 80px;
+  border-radius: 18px;
+  border: 2px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  transition: 0.3s ease;
+}
+
+.tool-box img {
+  width: 50%;
+  height: 50%;
+  object-fit: contain;
+}
+
+.tool-box:hover {
+  transform: translateY(-6px) scale(1.03);
+  border: 2px solid transparent;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ========================= */
+/* LAPTOP (≤1200px) */
+/* ========================= */
+
+@media (max-width: 1200px) {
+
+  .about-section {
+    width: 90%;
+    padding-top: 140px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .profile-img img {
+    max-width: 420px;
+  }
+
+  .sub-grid {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 35px;
+    gap: 25px;
+  }
+
+  .tool-box {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+/* ========================= */
+/* LARGE TABLET (≤1024px) */
+/* ========================= */
+
+@media (max-width: 1024px) {
+
+  .about-section {
+    width: 92%;
+    padding-top: 120px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .profile-img img {
+    max-width: 400px;
+  }
+
+  .sub-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 30px;
+  }
+
+  .tool {
+    justify-content: center;
+  }
+
+  .tool-box {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* ========================= */
+/* SMALL TABLET (≤768px) */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .about-me h3 {
+    font-size: 28px;
+  }
+
+  .about-text {
+    text-align: center;
+  }
+
+  .about-text p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .profile-img img {
+    max-width: 320px;
+  }
+
+  .sub-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .card {
+    text-align: center;
+    padding: 28px 20px;
+  }
+
+  .tool-box {
+    width: 95px;
+    height: 95px;
+  }
+}
+
+/* ========================= */
+/* MOBILE (≤600px) */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+  .about-section {
+    width: 100%;
+    padding-top: 80px;
+  }
+
+  .about-me h5 {
+    font-size: 12px;
+  }
+
+  .about-me h3 {
+    font-size: 24px;
+  }
+
+  .grid {
+    gap: 30px;
+  }
+
+  .profile-img img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 18px;
+    object-fit: contain;
+  }
+
+  .about-text {
+    text-align: center;
+  }
+
+  .about-text p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .sub-grid {
+    grid-template-columns: 1fr;
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .card {
+    padding: 22px 18px;
+    text-align: center;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+
+  .tool {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .tool-box {
+    width: 80px;
+    height: 80px;
+    padding: 10px;
+  }
+}
